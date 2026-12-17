@@ -1,0 +1,6 @@
+{
+  "name": "Taal Se Taal Mila — Acoustic Poster Studio",
+  "description": "An interactive graphic design poster exhibition and beat studio driven by the Keherwa monsoon rhythm of Taal Se Taal Mila, featuring live percussion synthesis and print-ready PNG/SVG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
